@@ -9,3 +9,5 @@ Tablet flipcharts for the Care Group module on hypertension and diabetes prevent
 - `lesson-a-*.html`, `lesson-b-*.html`, `lesson-NN-*.html`: one self-contained flipchart per lesson. Pictures, fonts and script are embedded, so each file works offline once opened.
 
 Published with GitHub Pages from the `main` branch.
+
+**Offline use.** `sw.js` stores `index.html` and all fourteen flipcharts on the tablet (about 23 MB) the first time the tablet has a connection, and refreshes them whenever it is online. It starts when any page of this site is opened, and the CMD Register also starts it. If a flipchart file is added or renamed, add it to the list in `sw.js` and raise `VERSION`.
